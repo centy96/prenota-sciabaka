@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#fdfaf2">
   <title>Prenota un tavolo · Sciabaka</title>
-  <meta name="description" content="Richiedi un tavolo da Sciabaka al Porto delle Grazie di Roccella Ionica. Scegli giorno, orario e numero di persone e scrivici su WhatsApp o via email.">
+  <meta name="description" content="Richiedi un tavolo da Sciabaka al Porto delle Grazie di Roccella Ionica. Scegli giorno, orario e numero di persone e scrivici su WhatsApp.">
   <meta property="og:title" content="Prenota un tavolo da Sciabaka">
   <meta property="og:description" content="Porto delle Grazie · Roccella Ionica">
   <link rel="canonical" href="https://centy96.github.io/prenota-sciabaka/">
@@ -34,11 +34,11 @@
   <link rel="preload" as="image" type="image/webp" href="assets/acquerello.webp" fetchpriority="high">
   <link rel="preload" as="image" type="image/webp" href="assets/banco.webp" fetchpriority="high">
   <link rel="stylesheet" href="stile.css">
-  <link rel="stylesheet" href="prenota.css">
+  <link rel="stylesheet" href="prenota.css?v=pausa1">
   <link rel="stylesheet" href="pagina.css">
   <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/cormorant.woff2">
   <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/cormorant-italic.woff2">
-  <script defer src="prenota.js"></script>
+  <script defer src="prenota.js?v=pausa1"></script>
   <script defer src="ingresso.js"></script>
 </head>
 <body>
@@ -133,16 +133,16 @@
             </div>
           </div>
           <fieldset class="actions" aria-describedby="send-hint">
-            <legend>Come vuoi inviare la richiesta?</legend>
+            <legend>Invia la richiesta</legend>
             <div class="channels">
               <button type="submit" id="via-whatsapp" class="primary" aria-haspopup="dialog" aria-controls="request-info" aria-label="Continua su WhatsApp">
                 <svg class="icon" aria-hidden="true"><use href="#wa"/></svg>WhatsApp
               </button>
-              <button type="submit" id="via-email" class="primary" aria-haspopup="dialog" aria-controls="request-info" aria-label="Continua via email">
+              <button type="button" id="via-email" class="primary" disabled aria-describedby="email-status">
                 <svg class="icon" aria-hidden="true"><use href="#envelope"/></svg>Email
               </button>
             </div>
-            <p id="send-hint" class="hint">Il tavolo è riservato solo quando ricevi la conferma di Sciabaka.</p>
+            <p class="hint" id="send-hint"><span id="email-status">L’invio via email è temporaneamente sospeso.</span> Il tavolo è riservato solo dopo la conferma.</p>
           </fieldset>
         </form>
       <a class="call" href="tel:+390964368776">Oppure chiama lo 0964 368776</a>
